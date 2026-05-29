@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Hotel Genovie</title>
+  <meta name="description" content="Contact Hotel Genovie. Not all inquiries receive replies." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-body">
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-name">Hotel Genovie</span>
+        <span class="nav-logo-est">Est. 1887 &nbsp;·&nbsp; Members &amp; Invited Guests</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reservations.html">Reservations</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="events.html">Events &amp; Galas</a></li>
+        <li><a href="policies.html">Guest Policies</a></li>
+        <li><a href="press.html">Press</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <div class="page-hero">
+    <div class="container--narrow">
+      <span class="eyebrow">Reach Us</span>
+      <h1>Contact</h1>
+      <p class="page-hero-desc">Hotel Genovie does not maintain a general inquiry line. Contact is best established through existing guests.</p>
+    </div>
+  </div>
+
+  <!-- Contact section -->
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info column -->
+        <div class="fade-in">
+          <h3>Hotel Information</h3>
+
+          <div class="contact-detail">
+            <div class="contact-detail-label">Address</div>
+            <div class="contact-detail-value">
+              Hotel Genovie<br>
+              17 Pendleton Court<br>
+              <em style="font-style: italic; color: var(--text-muted); font-size: 0.85rem;">
+                The hotel does not publish its full address through digital channels.
+                We prefer our guests to arrive with intention. Confirmed guests receive
+                complete directions upon reservation approval.
+              </em>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-label">Telephone</div>
+            <div class="contact-detail-value">
+              A number is provided to confirmed guests upon receipt of their reservation approval.
+              General telephone inquiries are not accepted.
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-label">Correspondence</div>
+            <div class="contact-detail-value">
+              correspondence@hotelgenovie.com<br>
+              <em style="font-style: italic; color: var(--text-muted); font-size: 0.85rem;">
+                Response times vary. Some inquiries are addressed promptly.
+                Others require additional consideration. A small number are held
+                until Management determines the appropriate moment to respond.
+              </em>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-label">Current Local Time</div>
+            <div class="contact-detail-value">
+              <span id="hotel-clock" style="font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--text);">—:—</span>
+              <br><em style="font-style: italic; color: var(--text-muted); font-size: 0.82rem;">
+                The front desk is staffed at all hours. If the desk appears to be
+                unattended, please wait. Someone will come.
+              </em>
+            </div>
+          </div>
+
+          <div class="contact-note">
+            <p>
+              For guests currently in residence: please contact the front desk directly.
+              For urgent matters pertaining to a current or former stay, please use the form
+              and select the appropriate subject.
+            </p>
+            <p style="margin-top: 0.75em;">
+              Members of the press are asked not to contact the hotel. Management has issued
+              all statements it intends to issue. See the
+              <a href="press.html" style="color: var(--gold); border-bottom: 1px solid var(--gold-pale);">Press page</a>
+              for all official statements.
+            </p>
+          </div>
+        </div>
+
+        <!-- Form column -->
+        <div class="contact-form-section fade-in" style="transition-delay: 0.15s;">
+          <h3>Send a Message</h3>
+
+          <form id="contact-form" novalidate>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+
+              <div class="form-group">
+                <label for="c-name">Your Name</label>
+                <input type="text" id="c-name" name="name" placeholder="Full name" />
+              </div>
+
+              <div class="form-group">
+                <label for="c-email">Email Address</label>
+                <input type="email" id="c-email" name="email" placeholder="For correspondence" />
+              </div>
+
+              <div class="form-group">
+                <label for="c-subject">Subject</label>
+                <select id="c-subject" name="subject">
+                  <option value="reservation">Reservation Inquiry</option>
+                  <option value="current-stay">Current Stay</option>
+                  <option value="former-stay">Former Stay</option>
+                  <option value="event">Events &amp; Galas</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="c-message">Message</label>
+                <textarea id="c-message" name="message" placeholder="Please be specific. Management reads all correspondence." style="min-height: 140px;"></textarea>
+              </div>
+
+              <div style="display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;">
+                <p class="form-note" style="font-size: 0.8rem; color: var(--text-muted); font-style: italic; flex: 1;">
+                  Not all messages receive a reply. This is not discourtesy.
+                </p>
+                <button type="submit" class="btn btn-dark">Send Message</button>
+              </div>
+
+            </div>
+          </form>
+
+          <!-- Success state -->
+          <div id="contact-success" class="form-success" style="margin-top: 0;">
+            <div class="ornament"><div class="ornament-diamond"></div></div>
+            <p class="form-success-title">Message Received</p>
+            <p class="form-success-body">
+              Your message has been received. A member of Management or their representative
+              will be in touch if appropriate.
+            </p>
+            <div class="ornament" style="margin-top: 1.5rem;"><div class="ornament-diamond"></div></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map placeholder -->
+  <section style="padding: 0; border-top: 1px solid var(--border-light);">
+    <div class="img-placeholder" style="height: 260px;">
+      <div class="img-placeholder-label">
+        Map not available<br>
+        <span style="font-size: 0.6rem; opacity: 0.55;">
+          Confirmed guests receive directions upon approval.<br>
+          Unconfirmed guests are asked to be patient.
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Hotel Genovie</div>
+          <div class="footer-brand-est">Established 1887</div>
+          <p class="footer-brand-desc">An establishment of quiet distinction. Members and invited guests only. Management reserves all rights.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="events.html">Events &amp; Galas</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Information</h4>
+          <ul class="footer-links">
+            <li><a href="policies.html">Guest Policies</a></li>
+            <li><a href="press.html">Press &amp; Statements</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; Hotel Genovie. All rights reserved and retained.</p>
+        <p class="footer-legal">Management is not responsible for experiences which cannot be categorised.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
